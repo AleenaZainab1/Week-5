@@ -1,0 +1,15 @@
+URL: https://www.python.org
+Status: 200
+
+URL: https://www.wikipedia.org
+Status: 200
+
+URL: https://www.example.com
+Status: 200
+
+URL: https://httpbin.org/get
+Status: 200
+
+URL: https://httpbin.org/delay/2
+Status: 200
+
